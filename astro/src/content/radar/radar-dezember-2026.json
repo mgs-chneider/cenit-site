@@ -1,0 +1,131 @@
+{
+  "monthLabel": "Dezember 2026",
+  "title": {
+    "de": "Früh anfangen, gesund bleiben",
+    "en": "Starting Early, Staying Healthy"
+  },
+  "subtitle": {
+    "de": "Kuratierte Einblicke in Forschung, Szene und Veranstaltungen – von CENIT e.V.",
+    "en": "Curated insights into research, events and developments in dance medicine – from CENIT e.V."
+  },
+  "highlight": {
+    "kicker": "★ Highlight · 13. Dezember 2026 · Online",
+    "title": {
+      "de": "Frühe Spezialisierung im Tanz – zwischen Leistungsanspruch und Gesundheit",
+      "en": "Early Specialisation in Dance – Between Performance Demands and Health"
+    },
+    "body": {
+      "de": "Wie früh muss ein Kind intensiv trainieren, um später an die Spitze zu kommen – und welchen Preis kann das haben? Dieser Frage widmet sich am 13. Dezember Dr. Judith-Elisa Kaufmann in der Online-Vortragsreihe von ta.med. Gerade im Tanz, und nicht nur im klassischen Ballett, beginnt die intensive Ausbildung oft schon im Kindesalter. Frühe Spezialisierung heißt dabei: über weite Teile des Jahres mit hohem Umfang in nur einer Tanzrichtung zu trainieren, während sich der Körper noch mitten in Wachstum und Entwicklung befindet. Der Vortrag beleuchtet aus wissenschaftlicher Sicht Chancen und Risiken, von Überlastungsverletzungen über psychische Erschöpfung bis zum vorzeitigen Ausstieg, und stellt den verbreiteten Mythos auf den Prüfstand, dass nur ein möglichst früher und intensiver Einstieg zur Spitzenleistung führt. Eine aktuelle Übersichtsarbeit aus der Sportwissenschaft mahnt dabei zu einem differenzierten Blick: Spezialisierung ging in mehreren Studien mit mehr Überlastungsverletzungen einher, doch ein Teil dieses Zusammenhangs lässt sich durch Trainingsumfang und fehlende Erholung erklären. Entscheidend sind demnach die Gesamtbelastung, ausreichende Regeneration und der individuelle Entwicklungsstand. Der Vortrag kombiniert einen kurzen Impuls mit ausführlicher Diskussion.",
+      "en": "How early does a child need to train intensively to reach the top later on – and what price might that come with? On 13 December, Dr Judith-Elisa Kaufmann addresses this question in ta.med's online lecture series. In dance, and not only in classical ballet, intensive training often begins in childhood. Early specialisation means training at high volume in a single dance style for much of the year while the body is still in the midst of growth and development. The lecture examines the opportunities and risks from a scientific perspective, from overuse injuries and psychological exhaustion to early dropout, and puts to the test the widespread myth that only the earliest and most intensive start leads to top performance. A recent review from sports science calls for a nuanced view: in several studies, specialisation was associated with more overuse injuries, yet part of this link can be explained by training volume and insufficient recovery. What matters most, therefore, is the overall load, adequate recovery and each young person's stage of development. The lecture combines a short keynote with an extended discussion."
+    },
+    "linkHref": "https://www.vereinonline.org/tamed/?veranstaltung=75533&dialog=1",
+    "linkLabel": {
+      "de": "Mehr erfahren",
+      "en": "Learn more"
+    }
+  },
+  "szeneKontext": [
+    {
+      "kicker": {
+        "de": "Unfallkasse NRW · Leitfaden · vorgestellt in tanz 11/2026",
+        "en": "Unfallkasse NRW · Guideline · featured in tanz 11/2026"
+      },
+      "headline": {
+        "de": "Risiko tanzt mit: Ein Leitfaden für Prävention im Bühnentanz",
+        "en": "Risk Dances Along: A Guideline for Prevention in Stage Dance"
+      },
+      "body": {
+        "de": "Mit den „Grundsätzen der Prävention im professionellen Bühnentanz“ hat die Unfallkasse Nordrhein-Westfalen einen umfassenden Leitfaden zum Arbeits- und Gesundheitsschutz vorgelegt, den die Fachzeitschrift tanz in ihrer Novemberausgabe vorstellt. Er richtet sich in erster Linie an Verantwortliche: Intendanzen, Ballettdirektionen, Leitungen von Ausbildungsstätten, Trainer*innen und Choreograf*innen, aber auch an Betriebsärzt*innen, Fachkräfte für Arbeitssicherheit und Personalvertretungen. Der Leitfaden reicht von Raumklima, Tanzböden und Partnerarbeit über die Planung von Training, Proben und Spielzeit bis zu körperlichen und psychischen Belastungen, Gesundheitsförderung, Vorsorge und der Rückkehr nach Verletzungen. Ausgangspunkt ist ein Gedanke, der auch CENIT antreibt: Im Tanz ist der Körper zugleich Arbeitsmittel und Kapital der Karriere. Prävention ist damit keine Kür, sondern Teil guter Arbeitsorganisation.",
+        "en": "With its “Principles of Prevention in Professional Stage Dance”, the statutory accident insurer of North Rhine-Westphalia (Unfallkasse NRW) has published a comprehensive guideline on occupational safety and health, presented in the November issue of the German dance magazine tanz. It is aimed primarily at those in charge: artistic directors, ballet directors, heads of training institutions, coaches and choreographers, as well as occupational physicians, safety specialists and staff representatives. The guideline covers everything from room climate, dance floors and partner work to the planning of training, rehearsals and the season, physical and psychological strain, health promotion, medical screening and returning to work after injury. Its starting point is an idea that also drives CENIT: in dance, the body is both the tool of the trade and the capital of a career. Prevention is therefore not an optional extra but part of good work organisation."
+      },
+      "linkHref": "https://www.unfallkasse-nrw.de/fileadmin/server/download/praevention_in_nrw/praevention_nrw_82.pdf",
+      "linkLabel": "unfallkasse-nrw.de (PDF)"
+    },
+    {
+      "kicker": {
+        "de": "Skoliose im Tanz · ta.med Qualitätszirkel 9. Dezember · Preventing Chronic Disease Okt. 2026",
+        "en": "Scoliosis in dance · ta.med quality circle 9 December · Preventing Chronic Disease Oct. 2026"
+      },
+      "headline": {
+        "de": "Skoliose: Warum Tanzlehrkräfte genauer hinsehen können",
+        "en": "Scoliosis: Why Dance Teachers Are Well Placed to Notice"
+      },
+      "body": {
+        "de": "Die idiopathische Skoliose des Jugendalters, eine seitliche Verkrümmung der Wirbelsäule unbekannter Ursache, betrifft etwa zwei bis drei Prozent aller Jugendlichen. Bei Tänzer*innen wurden in Studien teils deutlich höhere Raten auffälliger Screening-Befunde beschrieben; ob der Tanz dabei Ursache ist oder Menschen mit entsprechender Veranlagung eher zum Tanz finden, ist offen. In einem Kommentar in der Fachzeitschrift Preventing Chronic Disease plädiert eine junge Ballettänzerin, die selbst mit 14 Jahren die Diagnose erhielt, dafür, Tanzlehrkräfte für erste Anzeichen zu sensibilisieren: Sie sehen Haltung und Ausrichtung ihrer Schüler*innen regelmäßig, oft häufiger als jede Schuluntersuchung, und das gerade in den Wachstumsjahren, in denen eine Verkrümmung am ehesten fortschreitet. Diagnostik bleibt dabei ausdrücklich Sache der Medizin; Lehrkräfte können aber eine ärztliche Abklärung anregen. Aus ärztlicher Sicht greift ta.med das Thema am 9. Dezember auf: Im Qualitätszirkel Tanzmedizin/Performing Arts hält Dr. med. Nadja Jiresch einen Impulsvortrag zu Skoliose im Tanz, mit anschließender Fachdiskussion.",
+        "en": "Adolescent idiopathic scoliosis, a sideways curvature of the spine of unknown cause, affects around two to three percent of all adolescents. In dancers, some studies have described considerably higher rates of positive screening findings; whether dance is a cause or whether people with a predisposition are more likely to take up dance remains unclear. In a commentary in the journal Preventing Chronic Disease, a young ballet dancer who was herself diagnosed at 14 argues for raising dance teachers' awareness of early signs: they observe their students' posture and alignment regularly, often more frequently than any school screening, and precisely during the growth years when a curvature is most likely to progress. Diagnosis explicitly remains a medical task, but teachers can encourage a medical evaluation. ta.med takes up the topic from a medical perspective on 9 December: in its quality circle on dance and performing arts medicine, Dr Nadja Jiresch gives a short talk on scoliosis in dance, followed by a professional discussion."
+      },
+      "linkHref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13701130/",
+      "linkLabel": "Preventing Chronic Disease (PMC)"
+    }
+  ],
+  "forschung": [
+    {
+      "kicker": {
+        "de": "Kohortenstudie · BMC Sports Science, Medicine and Rehabilitation · Okt. 2026",
+        "en": "Cohort study · BMC Sports Science, Medicine and Rehabilitation · Oct. 2026"
+      },
+      "headline": {
+        "de": "Was 115 Profis aus vier deutschen Ballettkompanien im Funktionstest zeigen",
+        "en": "What 115 Professionals From Four German Ballet Companies Reveal in Functional Tests"
+      },
+      "body": {
+        "de": "Ein Team um Tabea Arens (Universität Hamburg und MSH Medical School Hamburg), unter anderem mit Beteiligung des BG Klinikums Hamburg und der Palucca Hochschule für Tanz Dresden, hat im Rahmen eines umfassenden Gesundheits- und Leistungsscreenings 115 Tänzer*innen aus vier klassischen Ballettkompanien in Deutschland untersucht. Acht Funktionstests erfassten Gleichgewicht, Kraftausdauer, Kraft und Sprungleistung. Die Ergebnisse unterschieden sich deutlich nach Geschlecht: Tänzerinnen schnitten beim Fersenheben besser ab, Tänzer bei Stütz-, Plank- und den meisten Sprungtests. Auffällig waren Seitenunterschiede zwischen den Beinen von mehr als 15 Prozent, die bei einbeinigen Sprüngen in die Höhe bei 30 Prozent und bei seitlichen Sprüngen bei 24 Prozent der Tänzer*innen auftraten. Insgesamt lag das Leistungsniveau unter dem von Athlet*innen anderer Sportarten. Für die Praxis bedeutet das: Regelmäßiges Screening macht sichtbar, wo gezieltes Kraft- und Sprungtraining ansetzen kann, und liefert Vergleichswerte, die es für Profitänzer*innen bislang kaum gab.",
+        "en": "A team led by Tabea Arens (University of Hamburg and MSH Medical School Hamburg), with contributors including BG Klinikum Hamburg and the Palucca University of Dance Dresden, examined 115 dancers from four classical ballet companies in Germany as part of a comprehensive health and performance screening. Eight functional tests assessed balance, muscular endurance, strength and hop performance. Results differed markedly by sex: female dancers performed better in the heel-rise test, male dancers in the upper-body stability test, the plank and most hop tests. Notably, side-to-side differences between the legs of more than 15 percent occurred in 30 percent of dancers in the single-leg vertical hop and in 24 percent in the side hop. Overall, performance levels were lower than those of athletes in other sports. For practice, this means that regular screening shows where targeted strength and jump training can help – and it provides reference values that have so far been scarce for professional dancers."
+      },
+      "citation": "Arens T et al. · BMC Sports Sci Med Rehabil 2026; 18:519 · DOI 10.1186/s13102-026-01836-0 · PMID 42920169 · Okt. 2026",
+      "linkHref": "https://doi.org/10.1186/s13102-026-01836-0",
+      "linkLabel": "BMC (Open Access)"
+    },
+    {
+      "kicker": {
+        "de": "Mixed-Methods-Studie · Journal of Back and Musculoskeletal Rehabilitation · Nov. 2026",
+        "en": "Mixed-methods study · Journal of Back and Musculoskeletal Rehabilitation · Nov. 2026"
+      },
+      "headline": {
+        "de": "Ständig im Check: Wann und warum Tänzer*innen auf ihre Haltung achten",
+        "en": "Constantly Checking: When and Why Dancers Attend to Their Posture"
+      },
+      "body": {
+        "de": "Tänzer*innen gelten als Meister*innen der Haltungskontrolle, und doch sind sie überzeugt, dass Haltung und Bewegungsqualität bewusste Aufmerksamkeit brauchen. Ein Team der University of Queensland mit Beteiligung des Harkness Center for Dance Injuries in New York hat 36 professionelle Tänzer*innen und Tänzer*innen in der Ausbildung dazu befragt, in Fokusgruppen und zusätzlich mit kurzen Abfragen per Smartphone im Alltag. Drei Themen kristallisierten sich heraus: Die Aufmerksamkeit für die eigene Haltung wird durch ganz unterschiedliche Reize ausgelöst, die Wachsamkeit dafür steigt oder sinkt je nach Situation, und der Zweck reicht von der Vermeidung von Schmerzen bis dahin, Emotionen bei sich selbst und beim Publikum zu beeinflussen. Körperliche, psychische und soziale Faktoren spielten dabei stets zusammen. Die Alltagsdaten bestätigten, wie häufig die Tänzer*innen ihre Haltung überprüfen. Die Autor*innen sehen darin Hinweise für die Gesundheit von Tänzer*innen und dafür, wie sich Haltungs- und Bewegungsgewohnheiten auch bei Nicht-Tänzer*innen verändern lassen.",
+        "en": "Dancers are regarded as masters of postural control, yet they believe that posture and movement quality require conscious attention. A team from the University of Queensland, with contributors from the Harkness Center for Dance Injuries in New York, asked 36 professional and pre-professional dancers about this, both in focus groups and through brief everyday smartphone check-ins. Three themes emerged: attention to one's own posture is triggered by a wide range of stimuli, vigilance rises or falls depending on the situation, and the purpose ranges from avoiding pain to influencing one's own emotions and those of the audience. Physical, psychological and social factors always played together. The everyday data confirmed how frequently dancers check their posture. The authors see this as relevant for dancer health and for understanding how posture and movement habits can be changed in non-dancers too."
+      },
+      "citation": "Zhang X et al. · J Back Musculoskelet Rehabil 2026 · DOI 10.1177/10538127261507133 · PMID 43070404 · Online ahead of print, Nov. 2026",
+      "linkHref": "https://doi.org/10.1177/10538127261507133",
+      "linkLabel": "SAGE Journals"
+    }
+  ],
+  "glossarBegriff": {
+    "slug": "en-pointe-spitzentanz-reife",
+    "title": {
+      "de": "En Pointe / Spitzentanz-Reife",
+      "en": "En Pointe / Pointe Readiness"
+    },
+    "teaser": {
+      "de": "Wann ist ein junger Körper bereit für den Spitzenschuh? Nicht das Alter allein entscheidet, sondern Kraft, Kontrolle, Trainingserfahrung und der Entwicklungsstand. Unser Glossar-Eintrag erklärt, woran sich Spitzentanz-Reife erkennen lässt und warum Geduld hier Prävention ist.",
+      "en": "When is a young body ready for pointe shoes? Age alone does not decide – strength, control, training experience and stage of development matter. Our glossary entry explains how pointe readiness can be assessed and why patience is a form of prevention here."
+    }
+  },
+  "kalender": [
+    {
+      "day": "9",
+      "month": "Dez",
+      "name": "ta.med Qualitätszirkel Tanzmedizin/Performing Arts: Skoliose im Tanz (für Ärzt*innen)",
+      "location": "Online · 17:30–19:00 Uhr",
+      "linkHref": "https://www.vereinonline.org/tamed/?veranstaltung=75799&dialog=1",
+      "linkLabel": "tamed.eu"
+    },
+    {
+      "day": "13",
+      "month": "Dez",
+      "name": "ta.med Vortragsreihe: Frühe Spezialisierung im Tanz – zwischen Leistungsanspruch und Gesundheit",
+      "location": "Online · 11:00 Uhr",
+      "linkHref": "https://www.vereinonline.org/tamed/?veranstaltung=75533&dialog=1",
+      "linkLabel": "tamed.eu"
+    }
+  ],
+  "slug": "radar-dezember-2026",
+  "indexTeaser": {
+    "de": "Frühe Spezialisierung im Tanz, ein neuer Präventionsleitfaden für den Bühnentanz, Skoliose im Blick und neue Studien zu Funktionstests bei Profis und zur bewussten Haltungskontrolle.",
+    "en": "Early specialisation in dance, a new prevention guideline for stage dance, a closer look at scoliosis, and new studies on functional testing in professionals and conscious postural control."
+  }
+}
