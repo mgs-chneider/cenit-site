@@ -1,0 +1,69 @@
+---
+import { getLocale } from "../i18n";
+
+const locale = getLocale(Astro.url.pathname);
+
+const t =
+  locale === "de"
+    ? {
+        title: "Gemeinnützigkeit und Spenden",
+        text: "CENIT e.V. ist als gemeinnützig anerkannt. Laut Freistellungsbescheid des Finanzamts für Körperschaften\u00a0I Berlin vom 08.12.2026 fördert der Verein Wissenschaft und Forschung, das öffentliche Gesundheitswesen sowie Kunst und Kultur. Für Spenden stellen wir gern Zuwendungsbestätigungen aus.",
+        contact: "Kontakt:",
+        account: "Spendenkonto",
+      }
+    : {
+        title: "Non-profit Status and Donations",
+        text: "CENIT e.V. is recognised as a non-profit organisation under German tax law. According to the exemption notice (Freistellungsbescheid) issued by the Berlin tax office for corporations (Finanzamt für Körperschaften\u00a0I) on 8 December 2026, the association promotes science and research, public health, and arts and culture. We are happy to issue donation receipts (Zuwendungsbestätigungen) for donations.",
+        contact: "Contact:",
+        account: "Donation account",
+      };
+---
+
+<section id="spenden" class="cenit-section">
+  <div class="cenit-container">
+    <h2 class="cenit-h2">{t.title}</h2>
+    <div class="cenit-axis-760 cenit-spenden">
+      <p>{t.text}</p>
+      <p>{t.contact} <a href="mailto:info@cenit-ev.de">info@cenit-ev.de</a></p>
+      <div class="cenit-spenden-konto">
+        <h3>{t.account}</h3>
+        <p lang="de">CENIT – Verein zur Förderung interdisziplinärer Tanzmedizin e.V.</p>
+        <p>IBAN: <span class="cenit-spenden-iban">DE30 1007 0024 0839 4405 00</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .cenit-spenden {
+    text-align: center;
+    font-size: 16px;
+    line-height: 1.7;
+    color: var(--cenit-text);
+  }
+  .cenit-spenden p {
+    margin: 0 0 12px 0;
+  }
+  .cenit-spenden a {
+    color: var(--cenit-purple);
+    text-decoration: underline;
+  }
+  .cenit-spenden-konto {
+    margin-top: 24px;
+    padding: 20px;
+    background: #fff;
+    border-top: 2px solid var(--cenit-gold);
+  }
+  .cenit-spenden-konto h3 {
+    margin: 0 0 10px 0;
+    font-size: 16px;
+    color: var(--cenit-purple);
+  }
+  .cenit-spenden-konto p:last-child {
+    margin-bottom: 0;
+  }
+  .cenit-spenden-iban {
+    white-space: nowrap;
+    font-weight: 600;
+  }
+</style>
